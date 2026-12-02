@@ -1,0 +1,18 @@
+{
+  "name": "anthropic-tagging",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "tsx --env-file=.env.local generate.ts",
+    "report": "tsx --env-file=.env.local report.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/gateway": "^4.0.158",
+    "ai": "^7.0.185"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
